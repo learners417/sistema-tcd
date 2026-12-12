@@ -1,0 +1,15 @@
+{
+  "name": "sistema-tcd",
+  "description": "El sistema operativo de Tu Clínica Digital para cada cliente: su cerebro, la edición de sus reels, anuncios que agendan, llamadas de diagnóstico y lunes de números, con su voz y su marca.",
+  "author": {
+    "name": "Javo Katz · Tu Clínica Digital"
+  },
+  "homepage": "https://tuclinica.digital",
+  "keywords": [
+    "tu clinica digital",
+    "anuncios",
+    "reels",
+    "llamadas de venta",
+    "numeros"
+  ]
+}
